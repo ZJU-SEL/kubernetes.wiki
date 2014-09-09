@@ -1,3 +1,5 @@
+Under construction.
+
 Tips that may help you debug why Kubernetes isn't working.
 
 ## General
