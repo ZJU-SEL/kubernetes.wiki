@@ -16,16 +16,16 @@ TODO: turning on verbose logging: https://github.com/golang/glog
 sudo docker ps -a
 ```
 
-## Platform-specific issues
-
-TODO
-
-## Networking problems
-
-TODO 
-
 ## By symptom
 
 * **Pod is in state `Waiting` forever**
 * kubecfg cannot reach apiserver: KUBERNETES_MASTER, KUBE_MASTER_IP
 * Cluster doesn't come up
+
+## Networking problems
+
+TODO 
+
+## Other provider-specific issues
+
+TODO
