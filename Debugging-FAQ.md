@@ -22,6 +22,7 @@ sudo docker ps -a
 * kubecfg cannot reach apiserver: KUBERNETES_MASTER, KUBE_MASTER_IP
 * kubecfg hangs forever
   * Ensure all components running: apiserver, controller, scheduler, etcd, kubelets
+  * Ensure all k8s components have --etcd_servers set correctly on the command line
 
 ## Networking problems
 
