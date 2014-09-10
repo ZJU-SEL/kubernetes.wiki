@@ -20,7 +20,8 @@ sudo docker ps -a
 
 * **Pod is in state `Waiting` forever**
 * kubecfg cannot reach apiserver: KUBERNETES_MASTER, KUBE_MASTER_IP
-* Cluster doesn't come up
+* kubecfg hangs forever
+  * Ensure all components running: apiserver, controller, scheduler, etcd, kubelets
 
 ## Networking problems
 
