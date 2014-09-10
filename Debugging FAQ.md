@@ -16,6 +16,10 @@ TODO: turning on verbose logging: https://github.com/golang/glog
 sudo docker ps -a
 ```
 
+## Platform-specific issues
+
+TODO
+
 ## Networking problems
 
 TODO 
