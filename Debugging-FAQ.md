@@ -28,6 +28,8 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
   * Ensure all backend components are running: controller, scheduler, etcd, kubelets
   * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
     * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
+* apiserver reports `Error synchronizing container: Get http://:10250/podInfo?podID=foo: dial tcp :10250: connection refused`
+  * No minion addresses were passed to the apiserver using `--machines` (see `hack/local-cluster-up.sh` for an example)
 * Cannot connect to the container
   * Try to telnet to the minion at its service port, and/or to the pod's IP and port
   * Check whether the container has been created in Docker: `sudo docker ps -a`
