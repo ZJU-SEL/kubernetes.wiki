@@ -12,6 +12,8 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
 
 ## By symptom
 
+* dev-build-and-up.sh waits for ever at `Waiting for cluster initialization`
+  * See provider-specific issues, below
 * kubecfg cannot reach apiserver
   * Ensure KUBERNETES_MASTER or KUBE_MASTER_IP is set, or use -h
   * Ensure apiserver is running
