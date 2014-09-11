@@ -27,7 +27,7 @@ sudo docker ps -a
 * kubecfg hangs forever
   * Ensure all components running: apiserver, controller, scheduler, etcd, kubelets
   * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
-    * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, in cluster/saltbase/salt/apiserver/default
+    * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
 
 ## Networking problems
 
