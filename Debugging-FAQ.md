@@ -15,7 +15,7 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
 ### Check Docker state directly
 
 ```
-sudo docker ps -a
+
 ```
 
 ## By symptom
@@ -29,6 +29,11 @@ sudo docker ps -a
   * Ensure all backend components are running: controller, scheduler, etcd, kubelets
   * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
     * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
+* Cannot connect to the container
+  * Try to telnet to the minion at its service port, and/or to the pod's IP and port
+  * Check whether the container has been created in Docker: `sudo docker ps -a`
+    * If you don't see the container, there could be a problem with the pod configuration, image, Docker, or Kubelet
+    * If you see containers created every 10 seconds, then container creation is failing or the container's process is failing
 
 ## Networking problems
 
