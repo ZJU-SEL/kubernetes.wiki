@@ -27,6 +27,12 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
     * If you don't see the container, there could be a problem with the pod configuration, image, Docker, or Kubelet
     * If you see containers created every 10 seconds, then container creation is failing or the container's process is failing
 
+## Build problems
+
+```
+rm -rf Godeps output _output
+```
+
 ## Networking problems
 
 TODO 
