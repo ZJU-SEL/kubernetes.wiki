@@ -2,13 +2,15 @@ Under construction.
 
 Tips that may help you debug why Kubernetes isn't working.
 
+Of course, also take a look at the [documentation](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs), especially the [getting-started guides](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs/getting-started-guides).
+
 ## General
 
 ### Check logs
 
-TODO: log location by distribution: /var/log, /tmp, journalctl
+Depending on the Linux distribution, the logs of system components, including Docker, will be in /var/log or /tmp, or can be accessed using journalctl on systemd-based systems, such as Fedora, RHEL7, or CoreOS.
 
-TODO: turning on verbose logging: https://github.com/golang/glog
+If you don't see much useful in the logs, you could try turning on verbose logging on the Kubernetes component you suspect has a problem. See https://github.com/golang/glog for more details.
 
 ### Check Docker state directly
 
@@ -18,14 +20,13 @@ sudo docker ps -a
 
 ## By symptom
 
-* **Pod is in state `Waiting` forever**
 * kubecfg cannot reach apiserver
   * Ensure KUBERNETES_MASTER or KUBE_MASTER_IP is set, or use -h
   * Ensure apiserver is running
     * Check that the process is running on the master
     * Check its logs
-* kubecfg hangs forever
-  * Ensure all components running: apiserver, controller, scheduler, etcd, kubelets
+* kubecfg hangs forever or a pod is in state `Waiting` forever
+  * Ensure all backend components are running: controller, scheduler, etcd, kubelets
   * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
     * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
 
