@@ -47,3 +47,10 @@ TODO
 ## Other provider-specific issues
 
 TODO
+
+### GCE
+
+* Ensure you can ssh to an instance, which may require enabling billing and/or creating an ssh key. Create an instance if you don't have one, then use `gcutil ssh` to ssh into it.
+* `gcutil listfirewalls ; gcutil getfirewall default-ssh`
+  * If `default-ssh` doesn't exist, do `gcutil addfirewall --description "SSH allowed from anywhere" --allowed=tcp:22 default-ssh`
+* `gcutil listnetworks`
