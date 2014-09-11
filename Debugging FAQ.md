@@ -37,7 +37,7 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
 ## Build problems
 
 ```
-rm -rf Godeps output _output
+rm -rf Godeps/_workspace/pkg output _output
 ```
 
 ## Networking problems
