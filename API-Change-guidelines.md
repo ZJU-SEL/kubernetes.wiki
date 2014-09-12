@@ -1,0 +1,17 @@
+Freely change pkg/api/types.go. 
+
+Update the most recent versioned package's conversion functions. (In, e.g., pkg/api/v1beta1/conversion.go)
+
+If necessary, you may add fields to the versioned package's objects. You may not remove fields or rename them (or change the json/yaml tags), because that will break clients.
+
+This allows us to make progress on the internal API without breaking clients. pkg/api/serialization_test.go should detect errors that will result in information being lost as a result of doing something wrong in modifying the API.
+
+At some point, we may want to cut a new version. Assume the new version is called v8 and the previous version is called v7:
+
+a. Copy what we have in pkg/api/types.go to pkg/api/v8/types.go.
+b. Fix up links in pkg/api/v7's conversion package-- now they convert to pkg/api/v8 and not pkg/api.
+c. pkg/api/v8 gets a new register.go and a conversion.go, the latter having nothing to do yet.
+d. Update pkg/api/latest to use the new version as the default.
+e. Update RAML documentation. (We really need to start auto generating it...)
+
+(Note that this info may need to change when we finish cutting v1beta2.)
