@@ -15,3 +15,5 @@ d. Update pkg/api/latest to use the new version as the default.
 e. Update RAML documentation. (We really need to start auto generating it...)
 
 (Note that this info may need to change when we finish cutting v1beta2.)
+
+Q (Clayton): what are we going to do about old clients that PUT old API versions that lack a field in the new internal?  Let them clobber it?  Intelligently merge once we get the conflicting version from etcd?  Seems like we need to know what version of the API the client submitted a result in to know whether to merge a field or not.
