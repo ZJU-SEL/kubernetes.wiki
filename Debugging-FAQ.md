@@ -1,5 +1,3 @@
-Under construction.
-
 Tips that may help you debug why Kubernetes isn't working.
 
 Of course, also take a look at the [documentation](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs), especially the [getting-started guides](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs/getting-started-guides).
