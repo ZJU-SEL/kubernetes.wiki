@@ -38,6 +38,8 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
   * Check whether the container has been created in Docker: `sudo docker ps -a`
     * If you don't see the container, there could be a problem with the pod configuration, image, Docker, or Kubelet
     * If you see containers created every 10 seconds, then container creation is failing or the container's process is failing
+* Why does PUT return `{"kind":"Status","creationTimestamp":null,"apiVersion":"v1beta1","status":"failure","message":"replicationController \"fooController\" cannot be updated: 105: Key already exists (/registry/controllers/fooController) [25464]","reason":"conflict","details":{"id":"fooController","kind":"replicationController"},"code":409}`?
+  * We use `resourceVersion` for optimistic concurrency. The value assigned by the system at the last mutation of the object needs to be provided when performing an update, in order to prevent accidentally clobbering another update. kubecfg achieves this by doing a GET of the object, extracting the resourceVersion, and inserting it into the json of the PUT, which defeats the purpose of the concurrency control, but works for single-user scenarios.
 
 ## Build problems
 
