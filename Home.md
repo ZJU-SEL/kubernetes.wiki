@@ -1,1 +1,6 @@
-Welcome to the kubernetes wiki!
+* [Kubernetes homepage](http://kubernetes.io)
+* [Kubernetes github home](https://github.com/GoogleCloudPlatform/kubernetes)
+* [User FAQ](../User-FAQ)
+* [Developer FAQ](../Developer-FAQ)
+* [Debugging FAQ](../Debugging-FAQ)
+* [Kubernetes Community Projects](../Kubernetes-Community)
