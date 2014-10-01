@@ -11,3 +11,4 @@ Community Kubernetes projects
   * [Corekube: Kubernetes on CoreOS and OpenStack](https://developer.rackspace.com/blog/running-coreos-and-kubernetes/)
 * [Configure dynamic container networking with CoreOS Flannel](https://coreos.com/blog/introducing-rudder/)
 * [Heat + Kubernetes](https://github.com/larsks/heat-kubernetes)
+* [Kubernetes + YARN](http://hortonworks.com/blog/openshift-v3-kubernetes-docker-hadoop-yarn/)
