@@ -4,4 +4,5 @@
 * [Developer FAQ](Developer-FAQ)
 * [Debugging FAQ](Debugging-FAQ)
 * [Kubernetes Community Projects](Kubernetes-Community)
+* [Media](Media)
 * [API Change Guidelines](API-Change-guidelines)
