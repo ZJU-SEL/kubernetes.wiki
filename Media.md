@@ -1,10 +1,13 @@
 ## Presentations
 
-TODO
+* [CloudOpen 2014](https://speakerdeck.com/jbeda/managed-containers-open-source-and-google)
+* [Google Cloud Platform Developer Roadshow 2014](https://speakerdeck.com/googlecloudplatform/containerizing-the-cloud-with-kubernetes-and-docker)
+* [OSCON 2014](https://speakerdeck.com/bgrant0607/managing-containerized-applications)
 
 ## Videos
 
-* [Google IO](http://youtu.be/tsk0pWf4ipw)
+* [Google IO 2014](http://youtu.be/tsk0pWf4ipw)
+* [DockerCon 2014](https://www.youtube.com/watch?v=06InE1XTlIo)
 
 ## Articles
 
