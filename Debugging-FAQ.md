@@ -10,8 +10,10 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
 
 ## Basic
 
-  * Ensure all backend components are running: apiserver, controller, scheduler, etcd, kubelets
-    * IMPORTANT: Some older turnup instructions don't include the scheduler. Ensure the scheduler is running on the master host.
+  * Ensure all backend components are running
+    * on master: apiserver, controller, scheduler, etcd
+      * IMPORTANT: Some older turnup instructions don't include the scheduler. Ensure the scheduler is running on the master host.
+    * on nodes: proxy, kubelet
   * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
     * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
 
