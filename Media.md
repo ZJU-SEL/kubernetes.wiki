@@ -3,6 +3,7 @@
 * [CloudOpen 2014](https://speakerdeck.com/jbeda/managed-containers-open-source-and-google)
 * [Google Cloud Platform Developer Roadshow 2014](https://speakerdeck.com/googlecloudplatform/containerizing-the-cloud-with-kubernetes-and-docker)
 * [OSCON 2014](https://speakerdeck.com/bgrant0607/managing-containerized-applications)
+* [GlueCon 2014](https://speakerdeck.com/jbeda/containers-at-scale)
 
 ## Videos
 
