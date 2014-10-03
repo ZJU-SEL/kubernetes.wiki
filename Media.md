@@ -10,6 +10,10 @@
 * [Google IO 2014](http://youtu.be/tsk0pWf4ipw)
 * [DockerCon 2014](https://www.youtube.com/watch?v=06InE1XTlIo)
 
+## Social media
+
+* [Twitter #kubernetes](https://twitter.com/search?src=typd&q=%23kubernetes)
+
 ## Articles
 
 TODO
