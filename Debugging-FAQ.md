@@ -10,7 +10,8 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
 
 ## Basic
 
-  * Ensure all backend components are running: controller, scheduler, etcd, kubelets
+  * Ensure all backend components are running: apiserver, controller, scheduler, etcd, kubelets
+    * IMPORTANT: Some older turnup instructions don't include the scheduler. Ensure the scheduler is running on the master host.
   * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
     * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
 
@@ -33,6 +34,7 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
 * kubecfg hangs forever or a pod is in state `Waiting` forever
   * Check whether hosts are being assigned to your pods. If not, then they aren't being scheduled.
   * Ensure kubelet is looking in the right place in etcd for its pods. If you see something like `DEBUG: get /registry/hosts/127.0.0.1/kubelet` in a kubelet's logs, then check whether the apiserver is using the same name or IP for that minion. If not, check the value of the --hostname_override command-line flag on kubelet.
+  * It could also be that the image fetch is not working. Check Docker logs.
 * apiserver reports `Error synchronizing container: Get http://:10250/podInfo?podID=foo: dial tcp :10250: connection refused`
   * Just means that pod foo has not yet been scheduled (see #1285)
   * Check whether the scheduler is running properly
