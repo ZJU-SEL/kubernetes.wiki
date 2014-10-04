@@ -8,12 +8,14 @@ Depending on the Linux distribution, the logs of system components, including Do
 
 If you don't see much useful in the logs, you could try turning on verbose logging on the Kubernetes component you suspect has a problem. See https://github.com/golang/glog for more details.
 
+You can see what containers have been created on a node using `docker ps -a`.
+
 ## Basic
 
   * Ensure all backend components are running
     * on master: apiserver, controller, scheduler, etcd
       * IMPORTANT: Some older turnup instructions don't include the scheduler. Ensure the scheduler is running on the master host.
-    * on nodes: proxy, kubelet
+    * on nodes: proxy, kubelet, docker
   * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
     * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
 
