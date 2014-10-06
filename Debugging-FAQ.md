@@ -33,6 +33,8 @@ You can see what containers have been created on a node using `docker ps -a`.
 * `dev-build-and-up.sh` reports `Docker failed to install on kubernetes-minion-1`
   * Verify that you can ssh into the minions
   * Check /var/log/salt/minion to see what part of the installation failed
+* `SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure` in the minion's salt log
+  * Try `python -c "import urllib2; req = urllib2.Request('https://get.docker.io/gpg'); response = urllib2.urlopen(req); print response.read()"`. If it fails with the above message, then Docker enabled SNI on docker.io and/or redirected to docker.com (which has SNI enabled).
 * kubecfg cannot reach apiserver
   * Ensure KUBERNETES_MASTER or KUBE_MASTER_IP is set, or use -h
   * Ensure apiserver is running
