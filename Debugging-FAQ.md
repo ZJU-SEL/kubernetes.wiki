@@ -6,7 +6,7 @@ When asking for help, please indicate your hosting platform (GCE, Vagrant, etc.)
 
 ### Checking logs
 
-Depending on the Linux distribution, the logs of system components, including Docker, will be in /var/log or /tmp, or can be accessed using journalctl on systemd-based systems, such as Fedora, RHEL7, or CoreOS.
+Depending on the Linux distribution, the logs of system components, including Docker, will be in /var/log or /tmp, or can be accessed using journalctl on systemd-based systems, such as Fedora, RHEL7, or CoreOS. Salt logs on minions are in /var/log/salt/minion.
 
 If you don't see much useful in the logs, you could try turning on verbose logging on the Kubernetes component you suspect has a problem. See https://github.com/golang/glog for more details.
 
@@ -30,6 +30,9 @@ You can see what containers have been created on a node using `docker ps -a`.
       * If so, check whether you can ssh into them
       * Check serial console output, if available
   * If it still doesn't work, see provider-specific issues below
+* `dev-build-and-up.sh` reports `Docker failed to install on kubernetes-minion-1`
+  * Verify that you can ssh into the minions
+  * Check /var/log/salt/minion to see what part of the installation failed
 * kubecfg cannot reach apiserver
   * Ensure KUBERNETES_MASTER or KUBE_MASTER_IP is set, or use -h
   * Ensure apiserver is running
