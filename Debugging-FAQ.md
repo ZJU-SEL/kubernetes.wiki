@@ -56,6 +56,10 @@ You can see what containers have been created on a node using `docker ps -a`.
 ## Build problems
 
 ```
+make clean
+```
+or
+```
 rm -rf Godeps/_workspace/pkg output _output
 ```
 
