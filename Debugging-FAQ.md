@@ -2,6 +2,8 @@ Tips that may help you debug why Kubernetes isn't working.
 
 Of course, also take a look at the [documentation](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs), especially the [getting-started guides](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs/getting-started-guides).
 
+When asking for help, please indicate your hosting platform (GCE, Vagrant, etc.) and OS distribution (Debian, CoreOS, Fedora, etc.).
+
 ### Checking logs
 
 Depending on the Linux distribution, the logs of system components, including Docker, will be in /var/log or /tmp, or can be accessed using journalctl on systemd-based systems, such as Fedora, RHEL7, or CoreOS.
