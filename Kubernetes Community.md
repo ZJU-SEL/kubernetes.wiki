@@ -1,5 +1,6 @@
 ## Projects
 
+* [cAdvisor: monitor container resource usage](https://github.com/google/cadvisor)
 * [OpenShift 3 and developer focused workflows](https://github.com/openshift/origin)
 * [Kubernetes-on-Mesos framework](https://github.com/mesosphere/kubernetes-mesos)
 * [Azure Kubernetes visualizer](https://github.com/Azure/azure-kubernetes-visualizer)
