@@ -8,11 +8,11 @@ This allows us to make progress on the internal API without breaking clients. pk
 
 At some point, we may want to cut a new version. Assume the new version is called v8 and the previous version is called v7:
 
-a. Copy what we have in pkg/api/types.go to pkg/api/v8/types.go.
-b. Fix up links in pkg/api/v7's conversion package-- now they convert to pkg/api/v8 and not pkg/api.
-c. pkg/api/v8 gets a new register.go and a conversion.go, the latter having nothing to do yet.
-d. Update pkg/api/latest to use the new version as the default.
-e. Update RAML documentation. (We really need to start auto generating it...)
+1. Copy what we have in pkg/api/types.go to pkg/api/v8/types.go.
+2. Fix up links in pkg/api/v7's conversion package-- now they convert to pkg/api/v8 and not pkg/api.
+3. pkg/api/v8 gets a new register.go and a conversion.go, the latter having nothing to do yet.
+4. Update pkg/api/latest to use the new version as the default.
+5. Update RAML documentation. (We really need to start auto generating it...)
 
 (Note that this info may need to change when we finish cutting v1beta2.)
 
