@@ -4,3 +4,9 @@ As discussed in [Docker's documentation](http://docs.docker.com/reference/builde
 ```
 { "command": [ "sh", "-c", "redis-server /etc/redis/redis.conf --slaveof $SERVICE_HOST $REDIS_MASTER_SERVICE_PORT"] }
 ```
+
+## How do I change the size of my cluster?
+
+Change NUM_MINIONS in the platform-specific config-default.sh file, such as [GCE's](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/cluster/gce/config-default.sh).
+
+Currently, NUM_MINIONS needs to be changed before turning up the cluster.
