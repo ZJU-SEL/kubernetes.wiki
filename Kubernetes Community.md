@@ -14,6 +14,7 @@
 * [Heat + Kubernetes](https://github.com/larsks/heat-kubernetes)
 * [Kubernetes + YARN](http://hortonworks.com/blog/openshift-v3-kubernetes-docker-hadoop-yarn/)
 * [Production containers workgroup](https://github.com/EmergingTechnologyInstitute/ProductionContainers/wiki/Production-Containers-Workgroup)
+* [Kubernetes Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Kubernetes+Plugin)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
