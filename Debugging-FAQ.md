@@ -45,7 +45,7 @@ You can see what's happening in Kubernetes with `cluster/kubecfg.sh list events`
 * You were able to create a `replicationController` but see no pods
   * The replication controller didn't create the pods. Check that the controller is running, and look at its logs.
 * kubecfg hangs forever or a pod is in state `Waiting` forever
-  * Check whether hosts are being assigned to your pods. If not, then they aren't being scheduled.
+  * Check whether hosts are being assigned to your pods. If not, then they aren't being scheduled. If they are, check Kubelet and Docker logs.
   * Ensure kubelet is looking in the right place in etcd for its pods. If you see something like `DEBUG: get /registry/hosts/127.0.0.1/kubelet` in a kubelet's logs, then check whether the apiserver is using the same name or IP for that minion. If not, check the value of the --hostname_override command-line flag on kubelet.
   * It could also be that the image fetch is not working (e.g., because you mistyped the image name). Check Docker logs.
 * apiserver reports `Error synchronizing container: Get http://:10250/podInfo?podID=foo: dial tcp :10250: connection refused`
