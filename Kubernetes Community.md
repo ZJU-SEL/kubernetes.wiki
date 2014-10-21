@@ -16,6 +16,7 @@
 * [Production containers workgroup](https://github.com/EmergingTechnologyInstitute/ProductionContainers/wiki/Production-Containers-Workgroup)
 * [Kubernetes Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Kubernetes+Plugin)
 * [OpenStack on Kubernetes](https://github.com/stackforge/kolla)
+* [Apache Stratos](http://stratos.apache.org/)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
