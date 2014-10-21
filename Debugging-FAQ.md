@@ -12,6 +12,8 @@ If you don't see much useful in the logs, you could try turning on verbose loggi
 
 You can see what containers have been created on a node using `docker ps -a`.
 
+You can see what's happening in Kubernetes with `cluster/kubecfg.sh list events`.
+
 ## Basic
 
   * Ensure all backend components are running
