@@ -1,15 +1,15 @@
 # Why Kubernetes?
 
 Kubernetes is:
-* lean: lightweight, simple, accessible
-* portable: public, private, hybrid, multi cloud
-* extensible: modular, pluggable, hookable, composable
+* **lean**: lightweight, simple, accessible
+* **portable**: public, private, hybrid, multi cloud
+* **extensible**: modular, pluggable, hookable, composable
 
-It builds upon a decade and a half of experience at Google running production workloads at scale, combined with best-of-breed practices from the community.
+Kubernetes builds upon a decade and a half of experience at Google running production workloads at scale, combined with best-of-breed ideas and practices from the community.
 
 # Why containers?
 
-* **application-centric management**: raising the level of abstraction from running an OS on virtual to running an application on an OS delivers the simplicity of PaaS with flexibility of IaaS
+* **application-centric management**: raising the level of abstraction from running an OS on virtual hardware to running an application on an OS using logical resources delivers the simplicity of PaaS with flexibility of IaaS
 * **Dev and Ops separation of concerns**: separation of build and deployment decouples applications from infrastructure
 * **agile application creation and deployment**: it's easier and faster to create a container image to run your app than a VM image
 * **continuous development, integration, and deployment**: build and deploy application images many times a day, with fast and easy rollbacks 
