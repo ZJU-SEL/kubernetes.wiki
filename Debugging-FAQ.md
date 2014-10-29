@@ -60,7 +60,7 @@ You can see what's happening in Kubernetes with `cluster/kubecfg.sh list events`
 * Why does PUT return `{"kind":"Status","creationTimestamp":null,"apiVersion":"v1beta1","status":"failure","message":"replicationController \"fooController\" cannot be updated: 105: Key already exists (/registry/controllers/fooController) [25464]","reason":"conflict","details":{"id":"fooController","kind":"replicationController"},"code":409}`?
   * We use `resourceVersion` for optimistic concurrency. The value assigned by the system at the last mutation of the object needs to be provided when performing an update, in order to prevent accidentally clobbering another update. kubecfg achieves this by doing a GET of the object, extracting the resourceVersion, and inserting it into the json of the PUT, which defeats the purpose of the concurrency control, but works for single-user scenarios.
 * `x509: certificate has expired or is not yet valid`
-  * Check whether the current time matches on client and server
+  * Check whether the current time matches on client and server. Use `ntpdate` for one-time clock synchronization.
 
 ## Build problems
 
