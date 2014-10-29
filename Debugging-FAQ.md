@@ -2,7 +2,7 @@ Tips that may help you debug why Kubernetes isn't working.
 
 Of course, also take a look at the [documentation](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs), especially the [getting-started guides](https://github.com/GoogleCloudPlatform/kubernetes/tree/master/docs/getting-started-guides).
 
-When asking for help, please indicate your hosting platform (GCE, Vagrant, etc.) and OS distribution (Debian, CoreOS, Fedora, etc.).
+When asking for help, please indicate your hosting platform (GCE, Vagrant, physical machines, etc.), OS distribution (Debian, CoreOS, Fedora, etc.), and special networking setup (Flannel, OVS, etc.).
 
 ### Checking logs
 
@@ -74,7 +74,8 @@ rm -rf Godeps/_workspace/pkg output _output
 
 ## Networking problems
 
-TODO 
+* My minions can't talk to the master
+  * Check the output of `ip addr`, `ip route show`, `traceroute kubernetes-master`, and `iptables --list`. Does the minion have the expected IP address and subnet? Is traffic going through the expected gateway? Is the master dropping the packets?
 
 ## Other provider-specific issues
 
