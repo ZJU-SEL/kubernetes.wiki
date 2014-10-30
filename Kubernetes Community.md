@@ -20,3 +20,4 @@
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
+* [Kubernetes on CoreOS/Fleet/Flannel](https://github.com/kelseyhightower/kubernetes-fleet-tutorial)
