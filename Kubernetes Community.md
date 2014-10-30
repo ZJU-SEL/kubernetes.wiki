@@ -17,6 +17,7 @@
 * [Kubernetes Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Kubernetes+Plugin)
 * [OpenStack on Kubernetes](https://github.com/stackforge/kolla)
 * [Apache Stratos](http://stratos.apache.org/)
+* [Jube: Kubernetes in Java](http://jubeio.github.io/jube/)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
