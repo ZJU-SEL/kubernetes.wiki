@@ -77,6 +77,14 @@ rm -rf Godeps/_workspace/pkg output _output
 * My minions can't talk to the master
   * Check the output of `ip addr`, `ip route show`, `traceroute kubernetes-master`, and `iptables --list`. Does the minion have the expected IP address and subnet? Is traffic going through the expected gateway? Is the master dropping the packets?
 
+## Other distribution-specific issues
+
+### Arch Linux
+
+If you use the "Host-only networking" feature with VirtualBox, make sure net-tools is installed.
+
+For more details see https://wiki.archlinux.org/index.php/VirtualBox
+
 ## Other provider-specific issues
 
 TODO
