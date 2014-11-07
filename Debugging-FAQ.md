@@ -39,7 +39,7 @@ You can see what's happening in Kubernetes with `cluster/kubecfg.sh list events`
   * Try `python -c "import urllib2; req = urllib2.Request('https://get.docker.io/gpg'); response = urllib2.urlopen(req); print response.read()"`. If it fails with the above message, then Docker enabled SNI on docker.io and/or redirected to docker.com (which has SNI enabled).
 * kubecfg cannot reach apiserver
   * Ensure KUBERNETES_MASTER or KUBE_MASTER_IP is set, or use -h
-  * Ensure apiserver is running
+  * Ensure apiserver is running (esp. if you receive 502 Bad Gateway)
     * Check that the process is running on the master
     * Check its logs
 * You were able to create a `replicationController` but see no pods
