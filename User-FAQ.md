@@ -13,4 +13,4 @@ Currently, NUM_MINIONS needs to be changed before turning up the cluster.
 
 ## How do I pull images from a private registry?
 
-* See the (answer on stackoverflow)[http://stackoverflow.com/questions/26788485/how-do-i-run-private-docker-images-on-google-container-engine]
+* See the [answer on stackoverflow](http://stackoverflow.com/questions/26788485/how-do-i-run-private-docker-images-on-google-container-engine)
