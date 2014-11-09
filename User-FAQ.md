@@ -10,3 +10,7 @@ As discussed in [Docker's documentation](http://docs.docker.com/reference/builde
 Change NUM_MINIONS in the platform-specific config-default.sh file, such as [GCE's](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/cluster/gce/config-default.sh).
 
 Currently, NUM_MINIONS needs to be changed before turning up the cluster.
+
+## How do I pull images from a private registry?
+
+* See the (answer on stackoverflow)[http://stackoverflow.com/questions/26788485/how-do-i-run-private-docker-images-on-google-container-engine]
