@@ -14,6 +14,10 @@ You can see what containers have been created on a node using `docker ps -a`.
 
 You can see what's happening in Kubernetes with `cluster/kubecfg.sh list events`.
 
+### etcd contents
+
+You can browse the contents of etcd with [etcdctl](https://github.com/coreos/etcdctl/).
+
 ## Basic
 
   * Ensure all backend components are running
