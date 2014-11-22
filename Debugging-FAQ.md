@@ -8,7 +8,7 @@ When asking for help, please indicate your hosting platform (GCE, Vagrant, physi
 
 Depending on the Linux distribution, the logs of system components, including Docker, will be in /var/log or /tmp, or can be accessed using journalctl on systemd-based systems, such as Fedora, RHEL7, or CoreOS. Salt logs on minions are in /var/log/salt/minion.
 
-If you don't see much useful in the logs, you could try turning on verbose logging on the Kubernetes component you suspect has a problem. See https://github.com/golang/glog for more details.
+If you don't see much useful in the logs, you could try turning on verbose logging on the Kubernetes component you suspect has a problem using `--v` or `--vmodule`, to at least level 4. See https://github.com/golang/glog for more details.
 
 You can see what containers have been created on a node using `docker ps -a`.
 
