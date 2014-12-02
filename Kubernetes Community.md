@@ -22,6 +22,7 @@
 * [Fabric8](http://fabric8.io/gitbook/)
 * [Circle CI](https://circleci.com/docs/docker#google-compute-engine-and-kubernetes)
 * [Digital Ocean](https://github.com/bketelsen/coreos-kubernetes-digitalocean)
+* [OpenStack](https://developer.rackspace.com/blog/running-coreos-and-kubernetes/)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
