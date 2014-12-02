@@ -20,6 +20,8 @@
 * [Java client](https://github.com/nirmal070125/KubernetesAPIJavaClient)
 * [Jube: Kubernetes in Java](http://jubeio.github.io/jube/)
 * [Fabric8](http://fabric8.io/gitbook/)
+* [Circle CI](https://circleci.com/docs/docker#google-compute-engine-and-kubernetes)
+* [Digital Ocean](https://github.com/bketelsen/coreos-kubernetes-digitalocean)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
