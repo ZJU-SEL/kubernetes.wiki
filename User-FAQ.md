@@ -1,3 +1,9 @@
+## Where should I get Kubernetes?
+
+This is covered by our [getting-started guide](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/getting-started-guides/binary_release.md).
+
+We recommend you do not use binaries from `http://storage.googleapis.com/kubernetes`, as these are neither official releases nor maintained.
+
 ## Use of environment variables on the command line
 
 As discussed in [Docker's documentation](http://docs.docker.com/reference/builder/#cmd), the container's command is not necessarily executed in a shell, in which case environment variables are not expanded in command-line arguments. In particular, non-default commands are specified via Kubernetes's API using the array form of Docker's `Cmd` argument, which causes the command to be `exec`ed directly. You can cause environment variables to be evaluated by simply making your command a shell, with your application's command line as its argument. For example:
