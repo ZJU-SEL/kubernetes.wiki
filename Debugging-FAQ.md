@@ -29,6 +29,11 @@ You can browse the contents of etcd with [etcdctl](https://github.com/coreos/etc
 
 ## By symptom
 
+* Pods stay Pending
+  * Use `cluster/kubectl.sh describe pod podname`; there should be events describing the last thing that happened to the pod.
+  * Use `cluster/kubectl.sh get events` to see all cluster events.
+  * If you see scheduler events but not kubelet events, look at kubelet logs.
+  * Do kubelet and apiserver agree about what the kubelet is called? (The 'Host' should match the node's hostname(), or the thing passed to kubelet's --hostname_override)
 * `dev-build-and-up.sh` waits for ever at `Waiting for cluster initialization`
   * Try `cluster/kube-down.sh` and `hack/dev-build-and-up.sh` again
     * If it still hangs, ctrl-c and try `hack/dev-build-and-push.sh`
