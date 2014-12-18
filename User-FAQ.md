@@ -4,12 +4,20 @@ This is covered by our [getting-started guide](https://github.com/GoogleCloudPla
 
 We recommend you do not use binaries from `http://storage.googleapis.com/kubernetes`, as these are neither official releases nor maintained.
 
+## Command not found?
+
+Kubernetes expects an argv array for the command. If you put your command and its arguments all in one string, that is interpreted as the command name. Put the arguments into separate array elements instead.
+
 ## Use of environment variables on the command line
 
 As discussed in [Docker's documentation](http://docs.docker.com/reference/builder/#cmd), the container's command is not necessarily executed in a shell, in which case environment variables are not expanded in command-line arguments. In particular, non-default commands are specified via Kubernetes's API using the array form of Docker's `Cmd` argument, which causes the command to be `exec`ed directly. You can cause environment variables to be evaluated by simply making your command a shell, with your application's command line as its argument. For example:
 ```
 { "command": [ "sh", "-c", "redis-server /etc/redis/redis.conf --slaveof $SERVICE_HOST $REDIS_MASTER_SERVICE_PORT"] }
 ```
+
+## Why can't my containers find the service they need to connect to?
+
+You need to create the service before creating the pods that will connect to the service. If this is not your problem, see the [Debugging-FAQ](../Debugging-FAQ).
 
 ## How do I change the size of my cluster?
 
