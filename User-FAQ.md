@@ -17,7 +17,11 @@ As discussed in [Docker's documentation](http://docs.docker.com/reference/builde
 
 ## Why can't my containers find the service they need to connect to?
 
-You need to create the service before creating the pods that will connect to the service. If this is not your problem, see the [Debugging-FAQ](Debugging-FAQ).
+You need to create the service before creating the pods that will connect to the service. 
+
+Also ensure you are using the correct [environment variable names](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/services.md#how-do-they-work).
+
+If neither of these is your problem, see the [Debugging-FAQ](Debugging-FAQ).
 
 ## How do I change the size of my cluster?
 
