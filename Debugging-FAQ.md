@@ -7,7 +7,7 @@ When asking for help, please indicate your hosting platform (GCE, Vagrant, physi
 ### Checking logs
 
 * Of your pod:
-  * ```cluster/kubectl.sh logs <podname> [<containername>]```
+  * ```cluster/kubectl.sh log <podname> [<containername>]```
 
 * Of kubernetes system components:
   * Depending on the Linux distribution, the logs of system components, including Docker, will be in /var/log or /tmp, or can be accessed using journalctl on systemd-based systems, such as Fedora, RHEL7, or CoreOS. Salt logs on minions are in /var/log/salt/minion.
