@@ -31,5 +31,5 @@ Currently, NUM_MINIONS needs to be changed before turning up the cluster.
 
 ## How do I pull images from a private registry?
 
-* For GKE and version 0.4, see the [answer on stackoverflow](http://stackoverflow.com/questions/26788485/how-do-i-run-private-docker-images-on-google-container-engine)
 * For more recent versions of Kubernetes, create the registry service with a PortalIP address of your choice within the portal IP range, and use that IP address for the registry name
+* For version 0.4 and older, see the [answer on stackoverflow](http://stackoverflow.com/questions/26788485/how-do-i-run-private-docker-images-on-google-container-engine)
