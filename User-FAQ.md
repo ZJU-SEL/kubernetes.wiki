@@ -33,7 +33,7 @@ Currently, NUM_MINIONS needs to be changed before turning up the cluster.
 If you are using a private registry that requires authentication, you need to create a .dockercfg file on all of your machines.  
 
 Running ```docker login -u xxx -p yyy -e zzz@zzzz https://registry.com```
-Will automatically create dockercfg at $HOME/.dockercfg.  You may need to place this in a specific directory on different providers. Further details [here](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/images.md#using-a-private-registry)
+will automatically create dockercfg at $HOME/.dockercfg.  You may need to place this in a specific directory on different providers. Further details [here](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/images.md#using-a-private-registry)
 
 ### How do I use the Google Cloud Storage backed private registry?
  1. Create a replication controller with 1 or more pods and the [google cloud storage registry image](https://registry.hub.docker.com/u/google/docker-registry/)
