@@ -5,7 +5,7 @@ Kubernetes is a system for managing containerized applications across multiple h
 Kubernetes is:
 * **lean**: lightweight, simple, accessible
 * **portable**: public, private, hybrid, multi cloud
-* **extensible**: modular, pluggable, hookable, composable
+* **extensible**: modular, pluggable, hookable, composable, toolable
 * **self-healing**: auto-placement, auto-restart, auto-replication
 
 Kubernetes builds upon a decade and a half of experience at Google running production workloads at scale, combined with best-of-breed ideas and practices from the community.
