@@ -27,3 +27,7 @@
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
 * [Kubernetes on CoreOS/Fleet/Flannel](https://github.com/kelseyhightower/kubernetes-fleet-tutorial)
+
+## Example workloads on Kubernetes
+* [Meteor](https://github.com/q42/meteor-on-gke)
+* [Vitess](https://github.com/youtube/vitess)
