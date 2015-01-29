@@ -23,6 +23,7 @@
 * [Circle CI](https://circleci.com/docs/docker#google-compute-engine-and-kubernetes)
 * [Digital Ocean](https://github.com/bketelsen/coreos-kubernetes-digitalocean)
 * [OpenStack](https://developer.rackspace.com/blog/running-coreos-and-kubernetes/)
+* [Kubernetes on Bosh](https://github.com/CloudCredo/kubernetes-release)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
