@@ -11,9 +11,9 @@ If you can not serve your shift, and you know this ahead of time, it is your res
 ## Traffic sources and responsibilities
 
    * GitHub [https://github.com/GoogleCloudPlatform/kubernetes/issues](issues) and [https://github.com/GoogleCloudPlatform/kubernetes/pulls](pull requests):  Your job is to be the first responder to all new issues and PRs.  All incoming issues should be tagged with a priority, and all incoming PRs should be assigned a reviewer.  If you are not equipped to do this (which is fine!), it is your job to seek guidance!.  It is not necessary to assign a reviewer to every new issue - just do first order triage.
-   * [[irc://irc.freenode.net/#google-containers][IRC]] (irc.freenode.net #google-containers): Your job is to be on IRC, watching for questions and answering or redirecting as needed.
-   * [[https://groups.google.com/forum/#!forum/google-containers][Email/Groups]]: Your job is to watch for new questions.  If you are not equipped to respond, it is your job to redirect to someone who can.
-   * [[http://stackoverflow.com/questions/tagged/kubernetes][StackOverflow]]: Your job is to watch for new topics.  If you are not equipped to respond, it is your job to redirect to someone who can.
+   * [irc://irc.freenode.net/#google-containers](IRC) (irc.freenode.net #google-containers): Your job is to be on IRC, watching for questions and answering or redirecting as needed.
+   * [https://groups.google.com/forum/#!forum/google-containers](Email/Groups): Your job is to watch for new questions.  If you are not equipped to respond, it is your job to redirect to someone who can.
+   * [http://stackoverflow.com/questions/tagged/kubernetes](StackOverflow): Your job is to watch for new topics.  If you are not equipped to respond, it is your job to redirect to someone who can.
 
 If you are not on duty you *DO NOT* need to do these things.  You are free to focus on "real work".
 
