@@ -29,13 +29,20 @@ Change NUM_MINIONS in the platform-specific config-default.sh file, such as [GCE
 
 Currently, NUM_MINIONS needs to be changed before turning up the cluster.
 
-## How do I pull images from a private registry?
+## How do I pull images from Google Container Registry?
+Kubernetes has native support for the [Google Container Regisry](https://cloud.google.com/tools/container-registry/), when running on Google Compute Engine.  If you are running your cluster on Google Compute Engine or Google Container Engine, simply use the full image name (e.g. ```gcr.io/my_project/image:tag```) and the kubelet will automatically authenticate and pull down your private image.
+
+
+## How do I pull images from another private registry?
 If you are using a private registry that requires authentication, you need to create a .dockercfg file on all of your machines.  
 
 Running ```docker login -u xxx -p yyy -e zzz@zzzz https://registry.com```
 will automatically create dockercfg at $HOME/.dockercfg.  You may need to place this in a specific directory on different providers. Further details [here](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/images.md#using-a-private-registry)
 
-### How do I use the Google Cloud Storage backed private registry?
+## How do I use the Google Cloud Storage backed private registry?
+**Update February 2015:** The [Google Container Regisry](https://cloud.google.com/tools/container-registry/) (see above) is a hosted private Docker registry, backed by Google Cloud Storage.
+
+To use the ```google/docker-registry``` container image:
  1. Create a replication controller with 1 or more pods and the [google cloud storage registry image](https://registry.hub.docker.com/u/google/docker-registry/)
  2. Create a Kubernetes service with a PortalIP address of your choice within the portal IP range, and use that IP address for the registry name.
 
