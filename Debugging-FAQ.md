@@ -13,7 +13,7 @@ When asking for help, please indicate your hosting platform (GCE, Vagrant, physi
   * Depending on the Linux distribution, the logs of system components, including Docker, will be in /var/log or /tmp, or can be accessed using journalctl on systemd-based systems, such as Fedora, RHEL7, or CoreOS. For example, `sudo journalctl -r -u kubelet`. Salt logs on minions are in /var/log/salt/minion.
   * If you don't see much useful in the logs, you could try turning on verbose logging on the Kubernetes component you suspect has a problem using `--v` or `--vmodule`, to at least level 4. See https://github.com/golang/glog for more details.
   * You can see what containers have been created on a node using `docker ps -a`.
-  * You can see what's happening in Kubernetes with `cluster/kubecfg.sh list events`.
+  * You can see what's happening in Kubernetes with `cluster/kubectl.sh list events`.
 
 ### etcd contents
 
@@ -47,14 +47,14 @@ You can browse the contents of etcd with [etcdctl](https://github.com/coreos/etc
   * Check /var/log/salt/minion to see what part of the installation failed
 * `SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure` in the minion's salt log
   * Try `python -c "import urllib2; req = urllib2.Request('https://get.docker.io/gpg'); response = urllib2.urlopen(req); print response.read()"`. If it fails with the above message, then Docker enabled SNI on docker.io and/or redirected to docker.com (which has SNI enabled).
-* kubecfg cannot reach apiserver
+* kubectl cannot reach apiserver
   * Ensure KUBERNETES_MASTER or KUBE_MASTER_IP is set, or use -h
   * Ensure apiserver is running (esp. if you receive 502 Bad Gateway)
     * Check that the process is running on the master
     * Check its logs
 * You were able to create a `replicationController` but see no pods
   * The replication controller didn't create the pods. Check that the controller is running, and look at its logs.
-* kubecfg hangs forever or a pod is in state `Waiting` forever
+* kubectl hangs forever or a pod is in state `Waiting` forever
   * Check whether hosts are being assigned to your pods. If not, then they aren't being scheduled. If they are, check Kubelet and Docker logs.
   * Ensure kubelet is looking in the right place in etcd for its pods. If you see something like `DEBUG: get /registry/hosts/127.0.0.1/kubelet` in a kubelet's logs, then check whether the apiserver is using the same name or IP for that minion. If not, check the value of the --hostname_override command-line flag on kubelet.
   * It could also be that the image fetch is not working (e.g., because you mistyped the image name). Check Docker logs.
@@ -68,7 +68,7 @@ You can browse the contents of etcd with [etcdctl](https://github.com/coreos/etc
     * If you don't see the container, there could be a problem with the pod configuration, image, Docker, or Kubelet
     * If you see containers created every 10 seconds, then container creation is failing or the container's process is failing
 * Why does PUT return `{"kind":"Status","creationTimestamp":null,"apiVersion":"v1beta1","status":"failure","message":"replicationController \"fooController\" cannot be updated: 105: Key already exists (/registry/controllers/fooController) [25464]","reason":"conflict","details":{"id":"fooController","kind":"replicationController"},"code":409}`?
-  * We use `resourceVersion` for optimistic concurrency. The value assigned by the system at the last mutation of the object needs to be provided when performing an update, in order to prevent accidentally clobbering another update. kubecfg achieves this by doing a GET of the object, extracting the resourceVersion, and inserting it into the json of the PUT, which defeats the purpose of the concurrency control, but works for single-user scenarios.
+  * We use `resourceVersion` for optimistic concurrency. The value assigned by the system at the last mutation of the object needs to be provided when performing an update, in order to prevent accidentally clobbering another update. kubectl achieves this by doing a GET of the object, extracting the resourceVersion, and inserting it into the json of the PUT, which defeats the purpose of the concurrency control, but works for single-user scenarios.
 * `x509: certificate has expired or is not yet valid`
   * Check whether the current time matches on client and server. Use `ntpdate` for one-time clock synchronization.
 
