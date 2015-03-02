@@ -25,6 +25,7 @@
 * [OpenStack](https://developer.rackspace.com/blog/running-coreos-and-kubernetes/)
 * [Kubernetes on Bosh](https://github.com/CloudCredo/kubernetes-release)
 * [Ruby client](https://github.com/Ch00k/kubr)
+* [Ansible playbooks for deploying Kubernetes](https://github.com/eparis/kubernetes-ansible)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
